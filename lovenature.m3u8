@@ -3,12 +3,6 @@
 #EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=1000000
 https://bamus-lovenature-lg.amagi.tv/720p-cc/index.m3u8
 
-##https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/1080p-cc/index.m3u8
-##https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8
-##https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
-##https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4Kp720.m3u8
-##http://nmk.ioapk.com:5050/4gtv-live208/index.m3u8
-
 ##https://aufannada.github.io/streaming/lovenature.m3u8
 
 ##http://185.246.209.113/LOVENATUREHD/tracks-v1a1/mono.m3u8
@@ -25,3 +19,8 @@ https://bamus-lovenature-lg.amagi.tv/720p-cc/index.m3u8
 ##http://vod.linknetott.swiftcontent.com/Content/HLS/Live/Channel%28ch368%29/index.m3u8
 ##http://vod.linknetott.swiftcontent.com/Content/HLS/Live/Channel%28ch368%29/Stream(02)/index.m3u8
 ##http://line.premiumpowers.net/play/live.php?mac=00:1A:79:73:45:10&extension=ts&stream=683089
+##https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/1080p-cc/index.m3u8
+##https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8
+##https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
+##https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4Kp720.m3u8
+##http://nmk.ioapk.com:5050/4gtv-live208/index.m3u8
