@@ -1,7 +1,11 @@
 #EXTM3U
 #EXT-X-VERSION:1
-#EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=1000000
-https://iptv.lancartech.co.id:443/Wawan007/Wawan1234/11.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=3410000
+http://123.253.54.61:8000/hls/a52/index.m3u8
+
+##EXTM3U
+##EXT-X-VERSION:1
+##EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=1000000
 
 ##https://aufannada.github.io/streaming/indosiar.m3u8
 
@@ -16,3 +20,4 @@ https://iptv.lancartech.co.id:443/Wawan007/Wawan1234/11.m3u8
 ##http://edge.linknetott.swiftserve.com/channelgroup3/cg331production/ch8/02.m3u8
 ##https://tvratu.my.id/vid/index.mpd?id=205&type=dash
 ##http://103.58.160.157:8278/720-INDOSIAR/playlist.m3u
+##https://iptv.lancartech.co.id:443/Wawan007/Wawan1234/11.m3u8
