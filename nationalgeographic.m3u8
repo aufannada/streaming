@@ -1,7 +1,7 @@
 #EXTM3U
 #EXT-X-VERSION:1
 #EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=1000000
-http://206.212.244.63/122/tracks-v1a1/mono.m3u8
+http://85.237.89.70:9590/uk-s/National-geographic-HD/tracks-v1a1/mono.m3u8
 
 ##https://aufannada.github.io/streaming/nationalgeographic.m3u8
 
@@ -24,3 +24,5 @@ http://206.212.244.63/122/tracks-v1a1/mono.m3u8
 ##http://45.159.74.13/NationalGeographic/tracks-v1a2/mono.m3u8
 ##http://195.181.169.162/US_National_Geographic_Channel/tracks-v1a1/mono.m3u8
 ##http://173.225.246.25:8889/udp/239.203.20.73:4003
+##http://206.212.244.63/122/tracks-v1a1/mono.m3u8
+##http://85.237.89.70:9590/uk-s/National-geographic-HD/index.m3u8
