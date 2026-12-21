@@ -1,7 +1,7 @@
 #EXTM3U
 #EXT-X-VERSION:1
 #EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=1000000
-http://84.17.50.102/discovery/tracks-v1a1/mono.ts.m3u8
+http://85.237.89.70:9590/uk-s/Discovery-Channel/tracks-v1a1/mono.m3u8
 
 ##https://aufannada.github.io/streaming/discovery.m3u8
 
@@ -22,3 +22,5 @@ http://84.17.50.102/discovery/tracks-v1a1/mono.ts.m3u8
 ##https://food-dlvr-ott.akamaized.net/primary/4/686a061683e44b518cdf57677e352ef3/index_21.m3u8
 ##http://vod.linknetott.swiftcontent.com/Content/HLS/Live/Channel%28ch29%29/index.m3u8
 ##http://vod.linknetott.swiftcontent.com/Content/HLS/Live/Channel%28ch29%29/Stream(02)/index.m3u8
+##http://84.17.50.102/discovery/tracks-v1a1/mono.ts.m3u8
+##http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8
