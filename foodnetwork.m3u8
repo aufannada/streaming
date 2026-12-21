@@ -3,10 +3,6 @@
 #EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=1000000
 http://85.237.89.70:9590/uk-s/Food-Network/tracks-v1a1/mono.m3u8
 
-##http://85.237.89.70:9590/uk-s/Food-Network/index.m3u8
-
-##http://23.237.104.106:8080/USA_FOOD_NETWORK/tracks-v1a1/mono.m3u8
-
 ##https://aufannada.github.io/streaming/foodnetwork.m3u8
 
 ##http://206.212.244.63/61/index.m3u8
@@ -23,3 +19,5 @@ http://85.237.89.70:9590/uk-s/Food-Network/tracks-v1a1/mono.m3u8
 ##http://vod.linknetott.swiftcontent.com/Content/HLS/Live/Channel%28ch355%29/index.m3u8
 ##http://vod.linknetott.swiftcontent.com/Content/HLS/Live/Channel%28ch355%29/Stream(02)/index.m3u8
 ##http://206.212.244.63/61/tracks-v1a1/mono.m3u8
+##http://23.237.104.106:8080/USA_FOOD_NETWORK/tracks-v1a1/mono.m3u8
+##http://85.237.89.70:9590/uk-s/Food-Network/index.m3u8
