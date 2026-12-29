@@ -1,7 +1,7 @@
 #EXTM3U
 #EXT-X-VERSION:1
 #EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=1000000
-https://live.cnnindonesia.com/transtv/smil:transtv/chunklist_w2685575259_b744100_sleng.m3u8
+https://video.detik.com/transtv-sec/smil:transtv.smil/chunklist_w559835147_b744100_sleng.m3u8
 
 ##https://aufannada.github.io/streaming/transtv.m3u8
 
@@ -20,3 +20,4 @@ https://live.cnnindonesia.com/transtv/smil:transtv/chunklist_w2685575259_b744100
 ##http://tv.premiumplus.tv/play/live.php?mac=00:1A:79:ad:93:91&stream=683100&extension=m3u8
 ##http://iptv.kilas7.com:80/live/kaukia/asdfrewq/3.m3u8
 ##http://119.82.250.109:8080/nl.m3u8?id=1145
+##https://live.cnnindonesia.com/transtv/smil:transtv/chunklist_w2685575259_b744100_sleng.m3u8
